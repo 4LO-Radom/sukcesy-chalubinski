@@ -10185,6 +10185,23 @@
     "waga": 349
   },
   {
+    "id": 614,
+    "rok": "2026/2027",
+    "rodzaj": "a",
+    "ranga": "regionalna",
+    "przedmiot": [
+      "polski"
+    ],
+    "konkurs": "37. Regionalny Konkurs Literacki",
+    "wynik": "II miejsce",
+    "etap": "brak etapów",
+    "uczen": "Julia Stanik 2b",
+    "opiekun": "Monika Łukasiewicz",
+    "uczestnicy": 2,
+    "zakonczony": true,
+    "waga": 349
+  },
+  {
     "id": 601,
     "rok": "2026/2027",
     "rodzaj": "n",
