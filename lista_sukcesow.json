@@ -10197,9 +10197,26 @@
     "etap": "brak etapów",
     "uczen": "Julia Stanik 2b",
     "opiekun": "Monika Łukasiewicz",
-    "uczestnicy": 2,
+    "uczestnicy": 3,
     "zakonczony": true,
     "waga": 349
+  },
+  {
+    "id": 615,
+    "rok": "2026/2027",
+    "rodzaj": "s",
+    "ranga": "regionalna",
+    "przedmiot": [
+      "wf"
+    ],
+    "konkurs": "Sztafetowe Biegi Przełajowe XXIII ROM",
+    "wynik": "I miejsce",
+    "etap": "brak etapów",
+    "uczen": "Milena Bogusiewicz 2h, Maria Jaśkiewicz 1d, Sandra Kołaczyk 1c, Hanna Kozieł 1a, Natasza Kwiecień 4h, Zofia Wosztyl 1e, Katarzyna Ziętek 1d",
+    "opiekun": "Justyna  Prygiel",
+    "uczestnicy": 8,
+    "zakonczony": true,
+    "waga": 316
   },
   {
     "id": 601,
