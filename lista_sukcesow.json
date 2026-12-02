@@ -10219,6 +10219,40 @@
     "waga": 316
   },
   {
+    "id": 616,
+    "rok": "2026/2027",
+    "rodzaj": "s",
+    "ranga": "międzyszkolna",
+    "przedmiot": [
+      "wf"
+    ],
+    "konkurs": "Piłka Nożna Chłopców, XXIII Radomska Olimpiada Młodzieży.",
+    "wynik": "III miejsce",
+    "etap": "e. międzyszkolny",
+    "uczen": "Maciej Ilczewski 4e, Tymoteusz Jęczkowski 4e, Ignacy Kąkol 2e, Fiodor Kowalczyk 4e, Milan Madej 2e, Jakub Mizak 4e, Igor Nowicki 2c, Marcel Popielarski 2i, Wiktor Rydz 3d, Wojciech Sadowski 4b, Aleksander Urbanelis 2e, Jakub Wojtunik 4i",
+    "opiekun": "Jakub Nowakowski",
+    "uczestnicy": 12,
+    "zakonczony": true,
+    "waga": 166
+  },
+  {
+    "id": 617,
+    "rok": "2026/2027",
+    "rodzaj": "s",
+    "ranga": "międzyszkolna",
+    "przedmiot": [
+      "wf"
+    ],
+    "konkurs": "Koszykówka Dziewcząt, XXIII Radomska Olimpiada Młodzieży.",
+    "wynik": "III miejsce",
+    "etap": "e. międzyszkolny",
+    "uczen": "Milena Bogusiewicz 2h, Weronika Frużyńska 1a, Lena Iskra 1e, Maria Jaśkiewicz 1d, Hanna Kępińska 1h, Jagoda Krzemińska 4a, Karolina Łochowska 1e, Antonina Patkowska 3h, Inez Rzeźnik 2a, Katarzyna Wnukowska 1h, Zofia Wosztyl 1e, Katarzyna Ziętek 1d",
+    "opiekun": "Jakub Nowakowski",
+    "uczestnicy": 12,
+    "zakonczony": true,
+    "waga": 166
+  },
+  {
     "id": 601,
     "rok": "2026/2027",
     "rodzaj": "n",
