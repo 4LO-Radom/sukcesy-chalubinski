@@ -10117,6 +10117,23 @@
     "waga": 447
   },
   {
+    "id": 618,
+    "rok": "2026/2027",
+    "rodzaj": "n",
+    "ranga": "ogólnopolska",
+    "przedmiot": [
+      "informatyka"
+    ],
+    "konkurs": "XXXIV Olimpiada Informatyczna",
+    "wynik": "zakwalifikowany:",
+    "etap": "II etap",
+    "uczen": "Franciszek Wojcieszak 3c",
+    "opiekun": "Katarzyna Kwiecień",
+    "uczestnicy": 1,
+    "zakonczony": false,
+    "waga": 428
+  },
+  {
     "id": 610,
     "rok": "2026/2027",
     "rodzaj": "a",
