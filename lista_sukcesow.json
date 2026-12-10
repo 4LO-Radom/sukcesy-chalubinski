@@ -10236,6 +10236,40 @@
     "waga": 316
   },
   {
+    "id": 619,
+    "rok": "2026/2027",
+    "rodzaj": "a",
+    "ranga": "międzyszkolna",
+    "przedmiot": [
+      "polski"
+    ],
+    "konkurs": "XIII Międzyszkolny Konkurs Recytatorski  „Od Jana Kochanowskiego do poety współczesnego”",
+    "wynik": "I miejsce",
+    "etap": "brak etapów",
+    "uczen": "Liliana Kapciak 1h",
+    "opiekun": "Monika Łukasiewicz",
+    "uczestnicy": 3,
+    "zakonczony": true,
+    "waga": 199
+  },
+  {
+    "id": 620,
+    "rok": "2026/2027",
+    "rodzaj": "a",
+    "ranga": "międzyszkolna",
+    "przedmiot": [
+      "polski"
+    ],
+    "konkurs": "XIII Międzyszkolny Konkurs Recytatorski  „Od Jana Kochanowskiego do poety współczesnego”",
+    "wynik": "wyróżnienie",
+    "etap": "brak etapów",
+    "uczen": "Lena Bogdańska 1h",
+    "opiekun": "Monika Łukasiewicz",
+    "uczestnicy": 3,
+    "zakonczony": true,
+    "waga": 199
+  },
+  {
     "id": 616,
     "rok": "2026/2027",
     "rodzaj": "s",
