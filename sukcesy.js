@@ -237,7 +237,7 @@ function utworzTabele(rekordy, sekcja) {
                     nowyKonkurs
                         ? r.konkurs +
                         (r.uczestnicy
-                                ? ` <small>(${r.uczestnicy} uczestników)</small>`
+                                ? ` <small>(${r.uczestnicy} u.)</small>`
                                 : "")
                         : ""
                 }</td>
