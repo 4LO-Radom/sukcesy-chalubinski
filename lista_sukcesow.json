@@ -10098,6 +10098,40 @@
     "zakonczony": true
   },
   {
+    "id": 625,
+    "rok": "2026/2027",
+    "rodzaj": "n",
+    "ranga": "ogólnopolska",
+    "przedmiot": [
+      "historia"
+    ],
+    "konkurs": "Olimpiada Solidarności. Dwie dekady historii",
+    "wynik": "zakwalifikowana:",
+    "etap": "e. wojewódzki",
+    "uczen": "Inga Wysmolińska 2d",
+    "opiekun": "Magdalena Jankowska",
+    "uczestnicy": null,
+    "zakonczony": false,
+    "waga": 448
+  },
+  {
+    "id": 626,
+    "rok": "2026/2027",
+    "rodzaj": "n",
+    "ranga": "ogólnopolska",
+    "przedmiot": [
+      "historia"
+    ],
+    "konkurs": "Olimpiada Solidarności. Dwie dekady historii",
+    "wynik": "zakwalifikowana:",
+    "etap": "e. wojewódzki",
+    "uczen": "Maria Kowalska 3d",
+    "opiekun": "Magdalena Jankowska",
+    "uczestnicy": null,
+    "zakonczony": false,
+    "waga": 448
+  },
+  {
     "id": 606,
     "rok": "2026/2027",
     "rodzaj": "a",
@@ -10132,6 +10166,57 @@
     "uczestnicy": 1,
     "zakonczony": false,
     "waga": 428
+  },
+  {
+    "id": 622,
+    "rok": "2026/2027",
+    "rodzaj": "n",
+    "ranga": "ogólnopolska",
+    "przedmiot": [
+      "chemia"
+    ],
+    "konkurs": "Olimpiada Wiedzy o Chemii",
+    "wynik": "zakwalifikowany:",
+    "etap": "II etap",
+    "uczen": "Błażej Pietroń 3a",
+    "opiekun": "Agnieszka Miciak",
+    "uczestnicy": null,
+    "zakonczony": false,
+    "waga": 426
+  },
+  {
+    "id": 623,
+    "rok": "2026/2027",
+    "rodzaj": "n",
+    "ranga": "ogólnopolska",
+    "przedmiot": [
+      "biologia"
+    ],
+    "konkurs": "Olimpiada Zdrowia PCK",
+    "wynik": "I miejsce",
+    "etap": "e. szkolny",
+    "uczen": "Jan Kwaczyński 4a",
+    "opiekun": "Justyna Baćmaga",
+    "uczestnicy": null,
+    "zakonczony": false,
+    "waga": 425
+  },
+  {
+    "id": 627,
+    "rok": "2026/2027",
+    "rodzaj": "n",
+    "ranga": "ogólnopolska",
+    "przedmiot": [
+      "biznes i zarządzanie"
+    ],
+    "konkurs": "XXIV edycja konkursu na pracę pisemną (NBP)",
+    "wynik": "I miejsce",
+    "etap": "brak etapów",
+    "uczen": "Roksana Papis 2c",
+    "opiekun": "Agnieszka Kozakiewicz",
+    "uczestnicy": 1,
+    "zakonczony": true,
+    "waga": 418
   },
   {
     "id": 610,
@@ -10217,6 +10302,24 @@
     "uczestnicy": 3,
     "zakonczony": true,
     "waga": 349
+  },
+  {
+    "id": 624,
+    "rok": "2026/2027",
+    "rodzaj": "n",
+    "ranga": "regionalna",
+    "przedmiot": [
+      "biologia",
+      "edukacja zdrowotna"
+    ],
+    "konkurs": "Olimpiada Szkół Promocji Zdrowia w Siedlcach",
+    "wynik": "III miejsce",
+    "etap": "brak etapów",
+    "uczen": "Marek Podlewski 2d, Jakub Zawadka 2d",
+    "opiekun": "Magdalena Jankowska",
+    "uczestnicy": null,
+    "zakonczony": true,
+    "waga": 325
   },
   {
     "id": 615,
