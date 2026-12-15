@@ -10236,6 +10236,23 @@
     "waga": 316
   },
   {
+    "id": 621,
+    "rok": "2026/2027",
+    "rodzaj": "s",
+    "ranga": "regionalna",
+    "przedmiot": [
+      "wf"
+    ],
+    "konkurs": "Piłka Ręczna Dziewcząt - XXIII Radomska Olimpiada Młodzieży",
+    "wynik": "I miejsce",
+    "etap": "e. międzyszkolny",
+    "uczen": "Milena Bogusiewicz 2H, Dominika Cibor 1E, Maria Jaśkiewicz 1D, Maja Kacprzak 4A, Sandra Kołaczyk 1C, Jagoda Krzemińska 4A, Magdalena Kucharska 2E, Ewa Lotko 1E, Aleksandra Muc 2I, Hanna Paluszek 2E, Inez Rzeźnik 2A, Zofia Wosztyl 1E, Katarzyna Ziętek 1D",
+    "opiekun": "Rafał Banaczek",
+    "uczestnicy": 13,
+    "zakonczony": true,
+    "waga": 316
+  },
+  {
     "id": 619,
     "rok": "2026/2027",
     "rodzaj": "a",
