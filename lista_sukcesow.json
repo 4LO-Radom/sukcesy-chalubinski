@@ -10109,7 +10109,7 @@
     "wynik": "zakwalifikowana:",
     "etap": "e. wojewódzki",
     "uczen": "Inga Wysmolińska 2d",
-    "opiekun": "Magdalena Jankowska",
+    "opiekun": "Marcin Kamańczyk",
     "uczestnicy": null,
     "zakonczony": false,
     "waga": 448
@@ -10126,7 +10126,7 @@
     "wynik": "zakwalifikowana:",
     "etap": "e. wojewódzki",
     "uczen": "Maria Kowalska 3d",
-    "opiekun": "Magdalena Jankowska",
+    "opiekun": "Marcin Kamańczyk",
     "uczestnicy": null,
     "zakonczony": false,
     "waga": 448
@@ -10180,7 +10180,41 @@
     "etap": "II etap",
     "uczen": "Błażej Pietroń 3a",
     "opiekun": "Agnieszka Miciak",
-    "uczestnicy": null,
+    "uczestnicy": 3,
+    "zakonczony": false,
+    "waga": 426
+  },
+  {
+    "id": 628,
+    "rok": "2026/2027",
+    "rodzaj": "n",
+    "ranga": "ogólnopolska",
+    "przedmiot": [
+      "chemia"
+    ],
+    "konkurs": "Olimpiada Wiedzy o Chemii",
+    "wynik": "zakwalifikowany:",
+    "etap": "II etap",
+    "uczen": "Szymon Kwiatkowski",
+    "opiekun": "Małgorzata Grzeszczyk-Wronka",
+    "uczestnicy": 3,
+    "zakonczony": false,
+    "waga": 426
+  },
+  {
+    "id": 629,
+    "rok": "2026/2027",
+    "rodzaj": "n",
+    "ranga": "ogólnopolska",
+    "przedmiot": [
+      "chemia"
+    ],
+    "konkurs": "Olimpiada Wiedzy o Chemii",
+    "wynik": "zakwalifikowana:",
+    "etap": "II etap",
+    "uczen": "Maja Lament",
+    "opiekun": "Małgorzata Grzeszczyk-Wronka",
+    "uczestnicy": 3,
     "zakonczony": false,
     "waga": 426
   },
@@ -10247,7 +10281,7 @@
     "wynik": "III miejsce",
     "etap": "kat. recytacja poezji",
     "uczen": "Amelia Chrząszcz 3d",
-    "opiekun": "Monika Łukasiewicz",
+    "opiekun": "Magdalena Jankowska",
     "uczestnicy": 7,
     "zakonczony": true,
     "waga": 349
@@ -10315,8 +10349,8 @@
     "konkurs": "Olimpiada Szkół Promocji Zdrowia w Siedlcach",
     "wynik": "III miejsce",
     "etap": "brak etapów",
-    "uczen": "Marek Podlewski 2d, Jakub Zawadka 2d",
-    "opiekun": "Magdalena Jankowska",
+    "uczen": "Zuzanna Kamińska 2b, Szymon Karcz 2b, Maja Majchrzyk 2b, Zofia Majkusiak 2b, Marek Podlewski 2d, Julian Rokita 2b, Lilla Sadowska 2b, Kuba Snopczyński 2b, Antoni Woźniak 2b, Jakub Zawadka 2d",
+    "opiekun": "Justyna Baćmaga",
     "uczestnicy": null,
     "zakonczony": true,
     "waga": 325
