@@ -10098,6 +10098,40 @@
     "zakonczony": true
   },
   {
+    "id": 630,
+    "rok": "2026/2027",
+    "rodzaj": "n",
+    "ranga": "maturalna",
+    "przedmiot": [
+      "historia"
+    ],
+    "konkurs": "Olimpiada Losy Żołnierza i dzieje oręża polskiego w latach 1531-1683. Od Obertyna do Wiednia.",
+    "wynik": "zakwalifikowana:",
+    "etap": "e. okręgowy",
+    "uczen": "Alicja Czarnecka 2e",
+    "opiekun": "Marcin Kamańczyk",
+    "uczestnicy": null,
+    "zakonczony": false,
+    "waga": 748
+  },
+  {
+    "id": 631,
+    "rok": "2026/2027",
+    "rodzaj": "n",
+    "ranga": "maturalna",
+    "przedmiot": [
+      "historia"
+    ],
+    "konkurs": "Olimpiada Losy Żołnierza i dzieje oręża polskiego w latach 1531-1683. Od Obertyna do Wiednia.",
+    "wynik": "zakwalifikowany:",
+    "etap": "e. okręgowy",
+    "uczen": "Jan Rdzanek 3d",
+    "opiekun": "Marcin Kamańczyk",
+    "uczestnicy": null,
+    "zakonczony": false,
+    "waga": 748
+  },
+  {
     "id": 625,
     "rok": "2026/2027",
     "rodzaj": "n",
